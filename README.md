@@ -1,4 +1,4 @@
-### Happy December!!!
+### Happy January!!!
 
 I'm Gianna and I love to code!  
 Let's get coding :D 
