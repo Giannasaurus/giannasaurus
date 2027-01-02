@@ -3,6 +3,10 @@
 I'm Gianna and I love to code!  
 Let's get coding :D 
 
+---
+
+Ts so peak twin 🥹🫶
+
 ## :hammer_and_wrench: My tech stack
 
 | | | 
